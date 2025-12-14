@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login Básico</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <form id="loginForm" class="card">
+      <h2>Iniciar sesión</h2>
+      <div class="field">
+        <label for="user">Usuario</label>
+        <input id="user" name="user" type="text" required />
+      </div>
+      <div class="field">
+        <label for="pass">Contraseña</label>
+        <input id="pass" name="pass" type="password" required />
+      </div>
+      <button type="submit">Entrar</button>
+      <p id="msg" class="msg"></p>
+    </form>
+
+    <div id="welcome" class="card hidden">
+      <h2>Bienvenido</h2>
+      <p id="welcomeText"></p>
+      <button id="logout">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
